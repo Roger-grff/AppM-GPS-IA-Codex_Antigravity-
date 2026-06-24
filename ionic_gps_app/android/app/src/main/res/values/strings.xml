@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ionic_gps_app</string>
+    <string name="title_activity_main">ionic_gps_app</string>
+    <string name="package_name">com.antigravity.gps.ionic</string>
+    <string name="custom_url_scheme">com.antigravity.gps.ionic</string>
+</resources>

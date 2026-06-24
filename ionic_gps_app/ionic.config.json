@@ -1,0 +1,7 @@
+{
+  "name": "ionic_gps_app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

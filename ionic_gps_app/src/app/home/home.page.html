@@ -1,0 +1,44 @@
+<ion-content [fullscreen]="true" class="map-content">
+  <!-- Map container -->
+  <div id="map" class="map-container"></div>
+
+  <!-- Glassmorphism Stats HUD overlay -->
+  <div class="stats-card">
+    <div class="stats-header">
+      <div class="status-dot" [class.active]="isTracking"></div>
+      <h2>Rastreador GPS</h2>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-item">
+        <span class="label">Velocidad</span>
+        <span class="value">{{ speed | number:'1.1-1' }} <span class="unit">km/h</span></span>
+      </div>
+      <div class="stat-item">
+        <span class="label">Precisión</span>
+        <span class="value">{{ accuracy | number:'1.0-0' }} <span class="unit">m</span></span>
+      </div>
+      <div class="stat-item">
+        <span class="label">Altitud</span>
+        <span class="value">{{ altitude | number:'1.0-0' }} <span class="unit">m</span></span>
+      </div>
+    </div>
+
+    <div class="coords-row">
+      <span>Lat: {{ lat?.toFixed(6) || '---' }}</span>
+      <span>Lng: {{ lng?.toFixed(6) || '---' }}</span>
+    </div>
+
+    <div class="actions">
+      <button class="glass-btn" (click)="toggleTracking()">
+        {{ isTracking ? 'Detener Rastreo' : 'Iniciar Rastreo' }}
+      </button>
+      <button class="glass-btn icon-only" (click)="recenterMap()">
+        📍
+      </button>
+      <button class= "glass-btn" (click)="toggleMapStyle()">
+        Cambiar modo mapa
+      </button>
+    </div>
+  </div>
+</ion-content>
